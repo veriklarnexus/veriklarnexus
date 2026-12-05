@@ -33,4 +33,5 @@ If you share our vision and enjoy AI, technology, and innovation, we'd love to c
 
 **One vision. Multiple minds. Unlimited possibilities.**
 
-#QuantVex #PersonalizedAI #CustomAI #AIAgents #AgenticAI #MultiAgentSystems #ArtificialIntelligence #GenerativeAI #MachineLearning #LLM #Python #AIInnovation #FutureOfAI #OpenSource
+#QuantVex #PersonalizedAI #CustomAI #AIAgents #AgenticAI #MultiAgentSystems #ArtificialIntelligence #GenerativeAI #MachineLearning #LLM #Python #AIInnovation #FutureOfAI
+
